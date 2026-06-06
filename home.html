@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AzAuto — Home</title>
+  <meta name="description" content="AzAuto is Jakarta's specialist workshop for high-performance and luxury vehicles. Ferrari, Porsche, Lamborghini, Rolls-Royce, Bentley." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="home.html" class="nav-logo" id="nav-logo-link">AzAuto</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="home.html" class="nav-link active">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="team.html" class="nav-link">Team</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="Asset/po.jpg" alt="AzAuto Workshop" class="hero-img" id="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text-block">
+        <p class="hero-tag" data-aos="fade-up">Est. 2009 — Jakarta</p>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="80">
+          Your car deserves<br/>better than <em>good enough.</em>
+        </h1>
+        <p class="hero-desc" data-aos="fade-up" data-aos-delay="160">We're a team of factory-trained specialists who work exclusively on high-performance vehicles. No shortcuts, no aftermarket guesswork — just the standard your car was built for.</p>
+        <a href="contact.html" class="btn-outline-hero" data-aos="fade-up" data-aos-delay="220" id="hero-booking-btn">Book an appointment</a>
+      </div>
+    </div>
+    <div class="hero-brand-strip">
+      <span class="brand-name">Ferrari</span><span class="brand-divider"></span>
+      <span class="brand-name">Lamborghini</span><span class="brand-divider"></span>
+      <span class="brand-name">Porsche</span><span class="brand-divider"></span>
+      <span class="brand-name">Rolls-Royce</span><span class="brand-divider"></span>
+      <span class="brand-name">Bentley</span><span class="brand-divider"></span>
+      <span class="brand-name">McLaren</span><span class="brand-divider"></span>
+      <span class="brand-name">Aston Martin</span>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item" data-aos="fade-up">
+          <span class="stat-num" data-count="1200">0</span><span class="stat-suffix">+</span>
+          <p class="stat-label">Cars serviced since 2009</p>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="80">
+          <span class="stat-num" data-count="15">0</span><span class="stat-suffix">yrs</span>
+          <p class="stat-label">In operation</p>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="160">
+          <span class="stat-num" data-count="8">0</span><span class="stat-suffix"></span>
+          <p class="stat-label">Certified technicians</p>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="240">
+          <span class="stat-num" data-count="7">0</span><span class="stat-suffix"></span>
+          <p class="stat-label">Marques serviced</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
